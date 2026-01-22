@@ -1,0 +1,502 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-01-21T11:54:11Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/304084975",
+        "addr:full": "Jalan Merbabu Nomor 62",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RS Dirgahayu Samarinda",
+        "operator:type": "private",
+        "rooms": "231",
+        "website": "http://www.rsdirgahayu.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1369385,
+          -0.4975237
+        ]
+      },
+      "id": "way/304084975"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/316793614",
+        "addr:city": "Samarinda",
+        "addr:full": "Jalan Gurami No.18 Samarinda",
+        "addr:housenumber": "18",
+        "addr:street": "Gurami",
+        "amenity": "hospital",
+        "capacity:persons": "3000",
+        "emergency": "yes",
+        "hospital:type": "C",
+        "name": "Rumah Sakit Islam Samarinda",
+        "operator": "Yayasan Rumah Sakit Islam",
+        "operator:type": "private",
+        "phone": "+62 541 741510",
+        "website": "https://dhonypratama.com/rumah-sakit-di-samarinda-daftar-lengkap",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1595442,
+          -0.5067751
+        ]
+      },
+      "id": "way/316793614"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/317762493",
+        "addr:city": "Samarinda",
+        "addr:full": "Jalan Kakap 23, Sungai Dama, Kec. Samarinda Ilir, Kota Samarinda, Kalimantan Timur 75242",
+        "amenity": "hospital",
+        "capacity:persons": "1500",
+        "healthcare": "hospital",
+        "healthcare:speciality": "psychiatry",
+        "hospital:type": "A",
+        "name": "RSJD Atma Husada Mahakam",
+        "official_name": "Rumah Sakit Jiwa Daerah Atma Husada Mahakam",
+        "operator": "Pemerintah Kota Samarinda",
+        "operator:type": "government",
+        "rooms": "50",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1599373,
+          -0.5056023
+        ]
+      },
+      "id": "way/317762493"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/326091418",
+        "addr:full": "Jl. Dahlia",
+        "amenity": "hospital",
+        "capacity:persons": "1000",
+        "healthcare": "hospital",
+        "hospital:type": "A",
+        "name": "RS Haji Darjad",
+        "operator:type": "private",
+        "rooms": "200",
+        "website": "https://rshajidarjad.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1487801,
+          -0.4947813
+        ]
+      },
+      "id": "way/326091418"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/326320746",
+        "addr:city": "Samarinda",
+        "addr:full": "Jalan Kadrie Oening No.86 RT. 35, Air Putih, Kec. Samarinda Ulu, Kota Samarinda, Kalimantan Timur 75124",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "hospital:type": "C",
+        "name": "RSU Samarinda Medika Citra",
+        "operator:type": "private",
+        "website": "http://rsusmc.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1245627,
+          -0.4723295
+        ]
+      },
+      "id": "way/326320746"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/326320920",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RS Siaga Al Munawarah Samarinda",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1419624,
+          -0.4740759
+        ]
+      },
+      "id": "way/326320920"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/326320969",
+        "addr:city": "Samarinda",
+        "addr:full": "Jalan Palang Merah No.1, Sidodadi, Kec. Samarinda Ulu, Kota Samarinda, Kalimantan Timur 75123",
+        "addr:postcode": "75123",
+        "addr:street": "Jl. Palang Merah No.1",
+        "amenity": "hospital",
+        "email": "unithumas@rsudaws.co.id",
+        "emergency": "yes",
+        "fax": "(0541) 744988",
+        "healthcare": "hospital",
+        "name": "RSUD Abdul Wahab Sjahranie",
+        "operator:type": "government",
+        "phone": "(0541) 738118",
+        "website": "https://www.rsudaws.co.id/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1441953,
+          -0.4808695
+        ]
+      },
+      "id": "way/326320969"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/354214034",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Tk. IV",
+        "operator:type": "private",
+        "website": "http://kesehatan.kaltimprov.go.id/downlot.php?file=Buku%20Saku%20kesehatan%20tahun%202014.pdf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1428524,
+          -0.5013614
+        ]
+      },
+      "id": "way/354214034"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/355652957",
+        "access:roof": "yes",
+        "addr:full": "Jl. D.I Panjaitan No. 77",
+        "amenity": "hospital",
+        "building:levels": "3",
+        "capacity:persons": "100",
+        "healthcare": "hospital",
+        "name": "RS Bersalin Qurrataayun",
+        "operator:type": "private",
+        "rooms": "20",
+        "website": "https://id.indonesiayp.com/company/541263/Rumah_Sakit_Qurrata_Ayun",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1832383,
+          -0.4622561
+        ]
+      },
+      "id": "way/355652957"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/357103556",
+        "addr:full": "Jl. Ahmad Yani",
+        "amenity": "hospital",
+        "building": "yes",
+        "building:levels": "3",
+        "capacity:persons": "150",
+        "hospital:type": "B",
+        "name": "Spesialis Mata (SMEC)",
+        "operator:type": "private",
+        "rooms": "15",
+        "url": "www.smec-group.com",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1555781,
+          -0.4783803
+        ]
+      },
+      "id": "way/357103556"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/412314339",
+        "addr:full": "Jl. HAMM Riffadin",
+        "alt_name": "RSUD IA Moeis",
+        "amenity": "hospital",
+        "capacity:persons": "500",
+        "healthcare": "hospital",
+        "hospital:type": "C",
+        "name": "RSUD I.A. Moeis",
+        "name:en": "I.A. Moeis Hospital",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1105683,
+          -0.5586711
+        ]
+      },
+      "id": "way/412314339"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/577330622",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "Paviliun Santo Gabriel RS Dirgahayu",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1367617,
+          -0.497219
+        ]
+      },
+      "id": "way/577330622"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/783003606",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "Pavilyun Gemma RS Dirgahayu",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1370493,
+          -0.4965587
+        ]
+      },
+      "id": "way/783003606"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/783009447",
+        "addr:city": "Samarinda",
+        "addr:full": "Jalan Teuku Umar No.Kelurahan, RT.34, Karang Asam Ilir, Kec. Sungai Kunjang, Kota Samarinda, Kalimantan Timur 75126",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RS Hermina Samarinda",
+        "operator:type": "private",
+        "website": "https://herminahospitals.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1092158,
+          -0.5074309
+        ]
+      },
+      "id": "way/783009447"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/784433493",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "Perawatan Anak St Theresia RS Dirgahayu",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1372418,
+          -0.4969864
+        ]
+      },
+      "id": "way/784433493"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1027658311",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "UPT BLUD Pusat Kesehatan Masyarakat Palaran",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1809597,
+          -0.5672315
+        ]
+      },
+      "id": "way/1027658311"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1352462137",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Puskesmas Lok Bahu",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0863194,
+          -0.4932618
+        ]
+      },
+      "id": "way/1352462137"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1612860125",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RSUD Korpri Abdul Wahab Sjahranie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.15037,
+          -0.4927369
+        ]
+      },
+      "id": "node/1612860125"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1612860144",
+        "amenity": "hospital",
+        "name": "Rumah Sakit Bhakti Nugraha"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1471884,
+          -0.4959625
+        ]
+      },
+      "id": "node/1612860144"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1612860145",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Tentara"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1428525,
+          -0.5015986
+        ]
+      },
+      "id": "node/1612860145"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2793976085",
+        "amenity": "hospital",
+        "name": "RS Tentara"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1421515,
+          -0.5011442
+        ]
+      },
+      "id": "node/2793976085"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3306920107",
+        "amenity": "hospital",
+        "name": "RSUD Abdul Wahab Syahranie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1435582,
+          -0.4793201
+        ]
+      },
+      "id": "node/3306920107"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3311493679",
+        "amenity": "hospital",
+        "name": "Akper Pemprov Kaltim"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1415769,
+          -0.4824172
+        ]
+      },
+      "id": "node/3311493679"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3311493680",
+        "amenity": "hospital",
+        "name": "BAPELKES"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1438036,
+          -0.4840794
+        ]
+      },
+      "id": "node/3311493680"
+    }
+  ]
+}
